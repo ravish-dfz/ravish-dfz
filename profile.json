@@ -28,18 +28,39 @@
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
-      { "icon": "work", "label": "DataFactZ" },
-      { "icon": "location_on", "label": "India" },
-      { "icon": "psychology", "label": "GenAI & RAG" }
+      {
+        "icon": "work",
+        "label": "DataFactZ"
+      },
+      {
+        "icon": "location_on",
+        "label": "India"
+      },
+      {
+        "icon": "psychology",
+        "label": "GenAI & RAG"
+      }
     ]
   },
   "about": {
     "title": "What I build at work",
     "items": [
-      { "icon": "description", "label": "Document extraction, ~1,000 docs/day" },
-      { "icon": "forum", "label": "RAG chatbots that cite sources" },
-      { "icon": "analytics", "label": "LLM tooling for BI migration" },
-      { "icon": "shield", "label": "Guardrails & LLM cost tracking" }
+      {
+        "icon": "description",
+        "label": "Document extraction, ~1,000 docs/day"
+      },
+      {
+        "icon": "forum",
+        "label": "RAG chatbots that cite sources"
+      },
+      {
+        "icon": "analytics",
+        "label": "LLM tooling for BI migration"
+      },
+      {
+        "icon": "shield",
+        "label": "Guardrails & LLM cost tracking"
+      }
     ]
   },
   "stack": {
@@ -48,28 +69,64 @@
       {
         "title": "AI",
         "items": [
-          { "icon": "cloud", "label": "Azure OpenAI" },
-          { "icon": "search", "label": "Azure AI Search" },
-          { "icon": "document_scanner", "label": "Document Intelligence" },
-          { "icon": "brand:langchain", "label": "LangChain" }
+          {
+            "icon": "cloud",
+            "label": "Azure OpenAI"
+          },
+          {
+            "icon": "search",
+            "label": "Azure AI Search"
+          },
+          {
+            "icon": "document_scanner",
+            "label": "Document Intelligence"
+          },
+          {
+            "icon": "brand:langchain",
+            "label": "LangChain"
+          }
         ]
       },
       {
         "title": "Backend & frontend",
         "items": [
-          { "icon": "brand:python", "label": "Python" },
-          { "icon": "brand:fastapi", "label": "FastAPI" },
-          { "icon": "brand:react", "label": "React" },
-          { "icon": "brand:typescript", "label": "TypeScript" }
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:fastapi",
+            "label": "FastAPI"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          }
         ]
       },
       {
         "title": "Platform",
         "items": [
-          { "icon": "brand:docker", "label": "Docker" },
-          { "icon": "brand:redis", "label": "Redis" },
-          { "icon": "bar_chart", "label": "Power BI" },
-          { "icon": "brand:githubactions", "label": "GitHub Actions" }
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:redis",
+            "label": "Redis"
+          },
+          {
+            "icon": "bar_chart",
+            "label": "Power BI"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
         ]
       }
     ]
@@ -100,9 +157,22 @@
   },
   "socials": {
     "items": [
-      { "icon": "language", "url": "https://ravish.fun" },
-      { "icon": "brand:github", "url": "https://github.com/ravish0409" },
-      { "icon": "brand:x", "url": "https://x.com/ravish0409" }
+      {
+        "icon": "brand:linkedin",
+        "url": "https://www.linkedin.com/in/isro"
+      },
+      {
+        "icon": "language",
+        "url": "https://ravish.fun"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/ravish0409"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/ravish0409"
+      }
     ],
     "variant": "chip",
     "fill": "tonal",
@@ -110,8 +180,18 @@
   },
   "buttons": {
     "items": [
-      { "icon": "language", "label": "Portfolio", "url": "https://ravish.fun", "style": "filled" },
-      { "icon": "person", "label": "Personal GitHub", "url": "https://github.com/ravish0409", "style": "tonal" }
+      {
+        "icon": "language",
+        "label": "Portfolio",
+        "url": "https://ravish.fun",
+        "style": "filled"
+      },
+      {
+        "icon": "person",
+        "label": "Personal GitHub",
+        "url": "https://github.com/ravish0409",
+        "style": "tonal"
+      }
     ],
     "card": false
   }
