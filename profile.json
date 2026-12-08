@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "login": "ravish-dfz",
+  "seed": "#1A73E8",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "wave",
+    "projects"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Ravish",
+    "subtitle": "AI/ML Engineer building production GenAI for enterprise",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      { "icon": "work", "label": "DataFactZ" },
+      { "icon": "location_on", "label": "India" },
+      { "icon": "psychology", "label": "GenAI & RAG" }
+    ]
+  },
+  "about": {
+    "title": "What I build at work",
+    "items": [
+      { "icon": "description", "label": "Document extraction, ~1,000 docs/day" },
+      { "icon": "forum", "label": "RAG chatbots that cite sources" },
+      { "icon": "analytics", "label": "LLM tooling for BI migration" },
+      { "icon": "shield", "label": "Guardrails & LLM cost tracking" }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "AI",
+        "items": [
+          { "icon": "cloud", "label": "Azure OpenAI" },
+          { "icon": "search", "label": "Azure AI Search" },
+          { "icon": "document_scanner", "label": "Document Intelligence" },
+          { "icon": "brand:langchain", "label": "LangChain" }
+        ]
+      },
+      {
+        "title": "Backend & frontend",
+        "items": [
+          { "icon": "brand:python", "label": "Python" },
+          { "icon": "brand:fastapi", "label": "FastAPI" },
+          { "icon": "brand:react", "label": "React" },
+          { "icon": "brand:typescript", "label": "TypeScript" }
+        ]
+      },
+      {
+        "title": "Platform",
+        "items": [
+          { "icon": "brand:docker", "label": "Docker" },
+          { "icon": "brand:redis", "label": "Redis" },
+          { "icon": "bar_chart", "label": "Power BI" },
+          { "icon": "brand:githubactions", "label": "GitHub Actions" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": false
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      { "icon": "language", "url": "https://ravish.fun" },
+      { "icon": "brand:github", "url": "https://github.com/ravish0409" },
+      { "icon": "brand:x", "url": "https://x.com/ravish0409" }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      { "icon": "language", "label": "Portfolio", "url": "https://ravish.fun", "style": "filled" },
+      { "icon": "person", "label": "Personal GitHub", "url": "https://github.com/ravish0409", "style": "tonal" }
+    ],
+    "card": false
+  }
+}
