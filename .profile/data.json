@@ -1,0 +1,144 @@
+{
+ "key": "c8107ac7",
+ "stars": 0,
+ "contributions": 2238,
+ "repos": 3,
+ "followers": 1,
+ "languages": [
+  [
+   "Python",
+   11073
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 56,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 63,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 18,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 48,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 69,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 99,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 81,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 74,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 19,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 8,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 6,
+  "longest": 13
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "ravish-dfz",
+   "url": "https://github.com/ravish-dfz/ravish-dfz",
+   "text": "Profile README",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "claude-code",
+   "url": "https://github.com/ravish-dfz/claude-code",
+   "text": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "llm-whisperer-ocr",
+   "url": "https://github.com/ravish-dfz/llm-whisperer-ocr",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ]
+}
